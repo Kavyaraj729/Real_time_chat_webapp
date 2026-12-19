@@ -2,10 +2,6 @@ Real-Time Chat Web App
 
 A full-stack real-time chat application built using the MERN stack (MongoDB, Express.js, React.js, Node.js), integrated with Socket.IO for real-time communication and Zustand for lightweight and efficient global state management.
 
-## 🚀 Live Demo
-
-👉 [Live Project Link Here](https://your-deployed-link.com)  
-
 ## 🛠️ Tech Stack
 
 Frontend:
